@@ -95,7 +95,7 @@ Helper functions (e.g. token creation/verification) are located in `helpers/toke
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Aditya7880900936/Restaurant_Managment_System.git
+git clone https://github.com/SHREYANSHx07/Restaurant_Managment_System.git
 cd Restaurant_Managment_System
 ```
 
