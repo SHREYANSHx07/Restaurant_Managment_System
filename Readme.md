@@ -1,4 +1,5 @@
 Restaurant Management System – Go + Gin + MongoDB
+
 A production-ready Restaurant Management backend built with Go, Gin and MongoDB.
 This backend manages Users, Menus, Foods, Orders, Order Items, Tables and Invoices. It uses JWT (access + refresh tokens) for authentication and supports Role-Based Access Control (Admin / User). The project follows an MVC-like, modular structure.
 
